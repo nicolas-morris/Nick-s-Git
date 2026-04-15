@@ -1,0 +1,1 @@
+select * FROM lm_customer_license lc

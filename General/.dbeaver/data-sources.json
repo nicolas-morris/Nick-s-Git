@@ -1,0 +1,96 @@
+{
+	"folders": {},
+	"connections": {
+		"dbeaver-sample-database-sqlite-1": {
+			"provider": "sqlite-ee",
+			"driver": "sqlite_ee",
+			"original-provider": "sqlite",
+			"original-driver": "sqlite_jdbc",
+			"name": "DBeaver Sample Database (SQLite)",
+			"save-password": true,
+			"show-system-objects": true,
+			"configuration": {
+				"database": "C:\\Users\\nicolas\\AppData\\Roaming\\DBeaverData\\workspace6\\.metadata\\sample-database-sqlite-1\\Chinook.db",
+				"url": "jdbc:sqlite:C:\\Users\\nicolas\\AppData\\Roaming\\DBeaverData\\workspace6\\.metadata\\sample-database-sqlite-1\\Chinook.db",
+				"configurationType": "MANUAL",
+				"type": "dev",
+				"closeIdleConnection": true
+			},
+			"extensions": {
+				"ai.assistant": {
+					"confirmed": true,
+					"scope": "CURRENT_SCHEMA"
+				}
+			}
+		},
+		"mariaDB-1975a78864a-5a268d03c41e4c64": {
+			"provider": "mysql-ee",
+			"driver": "mariaDB",
+			"name": "db.replica.dbeaver.infra",
+			"save-password": true,
+			"navigator-show-only-entities": true,
+			"navigator-hide-folders": true,
+			"navigator-hide-virtual": true,
+			"read-only": true,
+			"configuration": {
+				"host": "db.replica.dbeaver.infra",
+				"port": "3316",
+				"url": "jdbc:mariadb://db.replica.dbeaver.infra:3316/",
+				"configurationType": "MANUAL",
+				"home": "mysql_client",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"provider-properties": {
+					"@dbeaver-show-all-dbs@": "true"
+				},
+				"auth-model": "native"
+			},
+			"extensions": {
+				"ai.assistant": {
+					"confirmed": true
+				}
+			}
+		},
+		"mysql8-19d639ced9e-1743f586fa542efd": {
+			"provider": "mysql-ee",
+			"driver": "mysql8",
+			"name": "localhost",
+			"save-password": true,
+			"configuration": {
+				"host": "localhost",
+				"port": "3306",
+				"url": "jdbc:mysql://localhost:3306/",
+				"configurationType": "MANUAL",
+				"type": "dev",
+				"closeIdleConnection": true,
+				"properties": {
+					"connectTimeout": "20000",
+					"rewriteBatchedStatements": "true",
+					"enabledTLSProtocols": "TLSv1,TLSv1.1,TLSv1.2,TLSv1.3",
+					"allowPublicKeyRetrieval": "TRUE"
+				},
+				"provider-properties": {
+					"@dbeaver-show-all-dbs@": "true"
+				},
+				"auth-model": "native"
+			}
+		}
+	},
+	"virtual-models": {"dbeaver-sample-database-sqlite-1":{":NewTable":{"constraints":{"NewTable_VK":{"type":"vpk","attributes":["ID"]}}},":Album":{"foreign-keys":[{"entity":"node://General/datasources/dbeaver-sample-database-sqlite-1/table/NewTable","constraint":"NewTable_VK","attributes":{"AlbumId":"ID"}}]}},"mysql8-19d639ced9e-1743f586fa542efd":{"sys":{":all_deals":{"properties":{"erd.diagram.state":{"serialized":"\u003cdiagram version\u003d\"1\" name\u003d\"empty\" time\u003d\"202604081045\"\u003e\u003centities\u003e\u003cdata-source id\u003d\"mysql8-19d639ced9e-1743f586fa542efd\"\u003e\u003centity id\u003d\"1\" name\u003d\"all_deals\" fq-name\u003d\"sys.all_deals\" order\u003d\"0\" color-bg\u003d\"255,128,64\" x\u003d\"40\" y\u003d\"40\"\u003e\u003cpath name\u003d\"sys\"/\u003e\u003c/entity\u003e\u003centity id\u003d\"2\" name\u003d\"Customers\" fq-name\u003d\"sys.Customers\" order\u003d\"1\" x\u003d\"436\" y\u003d\"95\"\u003e\u003cpath name\u003d\"sys\"/\u003e\u003c/entity\u003e\u003c/data-source\u003e\u003c/entities\u003e\u003crelations/\u003e\u003c/diagram\u003e"}},"constraints":{}}}}},
+	"connection-types": {
+		"dev": {
+			"name": "Development",
+			"color": "255,255,255",
+			"description": "Regular development database",
+			"auto-commit": true,
+			"confirm-execute": false,
+			"confirm-data-change": false,
+			"smart-commit": false,
+			"smart-commit-recover": true,
+			"auto-close-transactions": true,
+			"close-transactions-period": 1800,
+			"auto-close-connections": true,
+			"close-connections-period": 14400
+		}
+	}
+}
