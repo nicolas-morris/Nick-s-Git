@@ -50,33 +50,9 @@
 					"confirmed": true
 				}
 			}
-		},
-		"mysql8-19d639ced9e-1743f586fa542efd": {
-			"provider": "mysql-ee",
-			"driver": "mysql8",
-			"name": "localhost",
-			"save-password": true,
-			"configuration": {
-				"host": "localhost",
-				"port": "3306",
-				"url": "jdbc:mysql://localhost:3306/",
-				"configurationType": "MANUAL",
-				"type": "dev",
-				"closeIdleConnection": true,
-				"properties": {
-					"connectTimeout": "20000",
-					"rewriteBatchedStatements": "true",
-					"enabledTLSProtocols": "TLSv1,TLSv1.1,TLSv1.2,TLSv1.3",
-					"allowPublicKeyRetrieval": "TRUE"
-				},
-				"provider-properties": {
-					"@dbeaver-show-all-dbs@": "true"
-				},
-				"auth-model": "native"
-			}
 		}
 	},
-	"virtual-models": {"dbeaver-sample-database-sqlite-1":{":NewTable":{"constraints":{"NewTable_VK":{"type":"vpk","attributes":["ID"]}}},":Album":{"foreign-keys":[{"entity":"node://General/datasources/dbeaver-sample-database-sqlite-1/table/NewTable","constraint":"NewTable_VK","attributes":{"AlbumId":"ID"}}]}},"mysql8-19d639ced9e-1743f586fa542efd":{"sys":{":all_deals":{"properties":{"erd.diagram.state":{"serialized":"\u003cdiagram version\u003d\"1\" name\u003d\"empty\" time\u003d\"202604081045\"\u003e\u003centities\u003e\u003cdata-source id\u003d\"mysql8-19d639ced9e-1743f586fa542efd\"\u003e\u003centity id\u003d\"1\" name\u003d\"all_deals\" fq-name\u003d\"sys.all_deals\" order\u003d\"0\" color-bg\u003d\"255,128,64\" x\u003d\"40\" y\u003d\"40\"\u003e\u003cpath name\u003d\"sys\"/\u003e\u003c/entity\u003e\u003centity id\u003d\"2\" name\u003d\"Customers\" fq-name\u003d\"sys.Customers\" order\u003d\"1\" x\u003d\"436\" y\u003d\"95\"\u003e\u003cpath name\u003d\"sys\"/\u003e\u003c/entity\u003e\u003c/data-source\u003e\u003c/entities\u003e\u003crelations/\u003e\u003c/diagram\u003e"}},"constraints":{}}}}},
+	"virtual-models": {"dbeaver-sample-database-sqlite-1":{":NewTable":{"constraints":{"NewTable_VK":{"type":"vpk","attributes":["ID"]}}},":Album":{"foreign-keys":[{"entity":"node://General/datasources/dbeaver-sample-database-sqlite-1/table/NewTable","constraint":"NewTable_VK","attributes":{"AlbumId":"ID"}}]}}},
 	"connection-types": {
 		"dev": {
 			"name": "Development",

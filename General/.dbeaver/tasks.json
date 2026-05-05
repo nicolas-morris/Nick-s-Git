@@ -1,0 +1,41 @@
+{
+	"328fcefb-a85c-4e57-b3e7-b9579b8e7b90": {
+		"task": "mysqlDatabaseBackup",
+		"label": "MY SQL BackUP",
+		"description": "",
+		"createTime": "202604290829",
+		"updateTime": "202604290829",
+		"state": {
+			"project": "General",
+			"dataSource": "mysql8-19d639ced9e-1743f586fa542efd",
+			"databaseObjects": [
+				"mysql8-19d639ced9e-1743f586fa542efd/sys"
+			],
+			"tool.user": "",
+			"tool.password": "",
+			"tools.wizard.MySQLExportSettings.extraArgs": "",
+			"clientHomeName": "mysql_client",
+			"export.outputFilePattern": "dump-${database}-${timestamp}.sql",
+			"export.outputFolder": "C:\\Users\\nicolas\\Downloads",
+			"MySQL.export.method": "NORMAL",
+			"MySQL.export.noCreateStatements": "false",
+			"MySQL.export.compressed": "false",
+			"MySQL.export.addDropStatements": "true",
+			"MySQL.export.disableKeys": "true",
+			"MySQL.export.extendedInserts": "true",
+			"MySQL.export.dumpEvents": "false",
+			"MySQL.export.comments": "false",
+			"MySQL.export.removeDefiner": "false",
+			"MySQL.export.binariesInHex": "false",
+			"MySQL.export.noData": "false",
+			"MySQL.export.noRoutines": "false",
+			"MySQL.export.showViews": "false",
+			"MySQL.overrideNativeCredentials": "false",
+			"exportObjects": [
+				{
+					"catalog": "mysql8-19d639ced9e-1743f586fa542efd/sys"
+				}
+			]
+		}
+	}
+}
